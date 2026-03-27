@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para o Meu Amor</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #ffe6e6;
+            color: #4a4a4a;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background-color: #ffb3b3;
+            padding: 40px 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #cc0000;
+        }
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+        .photo-frame {
+            border: 10px solid white;
+            border-bottom: 40px solid white;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+            display: inline-block;
+            margin: 20px;
+            transform: rotate(-3deg);
+            transition: transform 0.3s;
+        }
+        .photo-frame:hover {
+            transform: rotate(0deg) scale(1.05);
+        }
+        .photo-frame img {
+            max-width: 100%;
+            height: auto;
+            width: 350px;
+            border-radius: 5px;
+        }
+        .message {
+            font-size: 1.2em;
+            line-height: 1.8;
+            margin: 30px 20px;
+            font-style: italic;
+        }
+        .music-player {
+            margin: 30px 0;
+            padding: 20px;
+            background-color: #ffe6e6;
+            border-radius: 10px;
+        }
+        .button {
+            background-color: #cc0000;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-top: 10px;
+        }
+        .button:hover {
+            background-color: #990000;
+        }
+        #reasons {
+            display: none;
+            margin-top: 20px;
+            text-align: left;
+            padding: 0 40px;
+            background-color: #fff0f0;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        #reasons li {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Para o Homem da Minha Vida ❤️</h1>
+        <p>Fiz isso pra te deixar felizinho dnv.</p>
+    </header>
+
+    <div class="container">
+        <div class="photo-frame">
+            <img src="nossa_foto.jpeg" alt="Nossa foto favorita">
+        </div>
+
+        <div class="message">
+            <p>"Meu principe, sei que os dias têm sido um pouco chatinhos pra vc, mas quero que você lembre que estou sempre aqui, sempre, por você. Você é incrível, o melhor do mundo todinhoooo, forte, e o seu sorriso é a melhor coisa desse universo inteiro, a melhor parte da minha vida. Vai ficar tudo bem,tabom meu amorzinho?  estamos juntinhos sempre meu gatinho gostoso"</p>
+            <p><strong>Com todo o meu amor, Sua Gatinha</strong></p>
+        </div>
+
+        <div class="music-player">
+            <h3>Dê o play na nossa música 🎵</h3>
+            <audio controls>
+                <source src="nossa_musica.mp3" type="audio/mpeg">
+                Seu navegador não suporta o formato de áudio.
+            </audio>
+        </div>
+
+        <button class="button" onclick="mostrarMotivos()">Clique aqui para uma surpresa</button>
+
+        <div id="reasons">
+            <h3 style="color: #cc0000; text-align: center;">EU AMO VOCEEEE LINDOOOO:</h3>
+            <ul>
+                <li>To com tanta saudade do seu abraço.</li>
+                <li>O jeitinho seu perfeito que me deixa tao feliz.</li>
+                <li>A sua força e dedicação em tudinho que faz.</li>
+                <li>O jeito como você sempre cuida de mim, eu te amo tanto.
+
+Agora me fala que vc deu um sorrisinho e pede a parte 2 da surpresa</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function mostrarMotivos() {
+            var div = document.getElementById('reasons');
+            if (div.style.display === 'none' || div.style.display === '') {
+                div.style.display = 'block';
+            } else {
+                div.style.display = 'none';
+            }
+        }
+    </script>
+
+</body>
+</html>
